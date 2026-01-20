@@ -33,8 +33,8 @@
 
 ### 3. Мобильный ассистент (Telegram Bot)
 Бот позволяет реагировать на инциденты на ходу. Реализованы Rich-уведомления с кнопками действий (Actionable Notifications).
-<p align="left">
-  <img src="mobile_bot.png" width="400" alt="Mobile Bot Interface">
+<p align="center">
+  <img src="mobile_bot.png" width="800" alt="Mobile Bot Interface">
 </p>
 
 ---
